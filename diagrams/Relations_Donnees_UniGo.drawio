@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- TITRE -->
+    <mxCell id="titre" value="Relations entre les données — UniGo" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1a1a1a;" vertex="1" parent="1">
+      <mxGeometry x="284" y="20" width="600" height="40" as="geometry" />
+    </mxCell>
+
+    <!-- TABLE UTILISATEURS -->
+    <mxCell id="util_header" value="Utilisateurs" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#185FA5;strokeColor=#0C447C;fontColor=#ffffff;fontSize=13;fontStyle=1;arcSize=10;align=center;" vertex="1" parent="1">
+      <mxGeometry x="434" y="80" width="200" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="util_pk" value="🔑 id" style="text;html=1;strokeColor=#B5D4F4;fillColor=#E6F1FB;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#0C447C;" vertex="1" parent="1">
+      <mxGeometry x="434" y="116" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="util_f1" value="nom · prénom · email_ENT" style="text;html=1;strokeColor=#B5D4F4;fillColor=#E6F1FB;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#185FA5;" vertex="1" parent="1">
+      <mxGeometry x="434" y="144" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="util_f2" value="rôle · note_moyenne · statut" style="text;html=1;strokeColor=#B5D4F4;fillColor=#E6F1FB;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#185FA5;" vertex="1" parent="1">
+      <mxGeometry x="434" y="172" width="200" height="28" as="geometry" />
+    </mxCell>
+
+    <!-- TABLE TRAJETS -->
+    <mxCell id="traj_header" value="Trajets" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F6E56;strokeColor=#085041;fontColor=#ffffff;fontSize=13;fontStyle=1;arcSize=10;align=center;" vertex="1" parent="1">
+      <mxGeometry x="100" y="340" width="200" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="traj_pk" value="🔑 id" style="text;html=1;strokeColor=#9FE1CB;fillColor=#E1F5EE;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#085041;" vertex="1" parent="1">
+      <mxGeometry x="100" y="376" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="traj_fk" value="🔗 conducteur_id" style="text;html=1;strokeColor=#9FE1CB;fillColor=#E1F5EE;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#0F6E56;" vertex="1" parent="1">
+      <mxGeometry x="100" y="404" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="traj_f1" value="départ · arrivée · date · heure" style="text;html=1;strokeColor=#9FE1CB;fillColor=#E1F5EE;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#0F6E56;" vertex="1" parent="1">
+      <mxGeometry x="100" y="432" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="traj_f2" value="places_total · places_dispo · état" style="text;html=1;strokeColor=#9FE1CB;fillColor=#E1F5EE;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#0F6E56;" vertex="1" parent="1">
+      <mxGeometry x="100" y="460" width="200" height="28" as="geometry" />
+    </mxCell>
+
+    <!-- TABLE RESERVATIONS -->
+    <mxCell id="res_header" value="Réservations" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#534AB7;strokeColor=#3C3489;fontColor=#ffffff;fontSize=13;fontStyle=1;arcSize=10;align=center;" vertex="1" parent="1">
+      <mxGeometry x="434" y="540" width="200" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="res_pk" value="🔑 id" style="text;html=1;strokeColor=#AFA9EC;fillColor=#EEEDFE;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#3C3489;" vertex="1" parent="1">
+      <mxGeometry x="434" y="576" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="res_fk1" value="🔗 trajet_id" style="text;html=1;strokeColor=#AFA9EC;fillColor=#EEEDFE;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#534AB7;" vertex="1" parent="1">
+      <mxGeometry x="434" y="604" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="res_fk2" value="🔗 passager_id" style="text;html=1;strokeColor=#AFA9EC;fillColor=#EEEDFE;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#534AB7;" vertex="1" parent="1">
+      <mxGeometry x="434" y="632" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="res_f1" value="état · date_réservation" style="text;html=1;strokeColor=#AFA9EC;fillColor=#EEEDFE;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#534AB7;" vertex="1" parent="1">
+      <mxGeometry x="434" y="660" width="200" height="28" as="geometry" />
+    </mxCell>
+
+    <!-- TABLE EVALUATIONS -->
+    <mxCell id="eval_header" value="Évaluations" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BA7517;strokeColor=#854F0B;fontColor=#ffffff;fontSize=13;fontStyle=1;arcSize=10;align=center;" vertex="1" parent="1">
+      <mxGeometry x="768" y="340" width="200" height="36" as="geometry" />
+    </mxCell>
+    <mxCell id="eval_pk" value="🔑 id" style="text;html=1;strokeColor=#FAC775;fillColor=#FAEEDA;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#633806;" vertex="1" parent="1">
+      <mxGeometry x="768" y="376" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="eval_fk1" value="🔗 auteur_id" style="text;html=1;strokeColor=#FAC775;fillColor=#FAEEDA;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#854F0B;" vertex="1" parent="1">
+      <mxGeometry x="768" y="404" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="eval_fk2" value="🔗 cible_id" style="text;html=1;strokeColor=#FAC775;fillColor=#FAEEDA;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#854F0B;" vertex="1" parent="1">
+      <mxGeometry x="768" y="432" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="eval_fk3" value="🔗 reservation_id" style="text;html=1;strokeColor=#FAC775;fillColor=#FAEEDA;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#854F0B;" vertex="1" parent="1">
+      <mxGeometry x="768" y="460" width="200" height="28" as="geometry" />
+    </mxCell>
+    <mxCell id="eval_f1" value="note · commentaire · date" style="text;html=1;strokeColor=#FAC775;fillColor=#FAEEDA;align=left;verticalAlign=middle;spacingLeft=8;fontSize=12;fontColor=#854F0B;" vertex="1" parent="1">
+      <mxGeometry x="768" y="488" width="200" height="28" as="geometry" />
+    </mxCell>
+
+    <!-- RELATION Utilisateurs → Trajets (1→N publie) -->
+    <mxCell id="rel1" value="1 → N&#xa;publie" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#0F6E56;fontColor=#0F6E56;fontSize=11;fontStyle=2;labelBackgroundColor=#E1F5EE;endArrow=open;endFill=0;" edge="1" source="util_header" target="traj_header" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- RELATION Utilisateurs → Réservations (1→N effectue) -->
+    <mxCell id="rel2" value="1 → N&#xa;effectue" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#534AB7;fontColor=#534AB7;fontSize=11;fontStyle=2;labelBackgroundColor=#EEEDFE;endArrow=open;endFill=0;" edge="1" source="util_header" target="res_header" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- RELATION Utilisateurs → Evaluations (1→N évalue) -->
+    <mxCell id="rel3" value="1 → N&#xa;auteur / cible" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=#BA7517;fontColor=#BA7517;fontSize=11;fontStyle=2;labelBackgroundColor=#FAEEDA;endArrow=open;endFill=0;" edge="1" source="util_header" target="eval_header" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- RELATION Trajets → Réservations (1→N contient) -->
+    <mxCell id="rel4" value="1 → N&#xa;contient" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#534AB7;fontColor=#534AB7;fontSize=11;fontStyle=2;labelBackgroundColor=#EEEDFE;endArrow=open;endFill=0;" edge="1" source="traj_header" target="res_header" parent="1">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+  </root>
+</mxGraphModel>
